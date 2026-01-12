@@ -13,13 +13,13 @@ const Gabriel = {
     code: ["C++", "Python", "Java", "PHP", "JavaScript"],
     technologies: {
         frontEnd: {
-            code: ["ReactJS", "JavaScript", "TypeScript", "HTML5"],
-            style: ["SASS", "CSS3", "Bootstrap"],
-            tools: ["Figma", "Illustrator", "Adobe XD"]
+            code: ["ReactJS", "JavaScript", "TypeScript", "HTML5", "Blade PHP Laravel"],
+            style: ["SASS", "CSS", "Bootstrap", "Tailwind"],
+            tools: ["Figma", "Illustrator"]
         },
         backEnd: {
-            code: ["Node.js", "Express"],
-            tools: ["Git", "Heroku", "Docker", "Linux"]
+            code: ["Node.js", "Express", "PHP Laravel"],
+            tools: ["Git", "Docker", "Linux"]
         },
         mobileApp: {
             native: ["Android Development", "IOS Development"],
@@ -27,13 +27,9 @@ const Gabriel = {
             tools: ["Xcode", "Android Studio"]
         },
         devOps: {
-            tools: ["AWS", "Docker", "Heroku"]
+            tools: ["Docker"]
         },
-        databases: ["MariaDB", "MongoDB", "MySQL"],
-        ai-ml:{
-            code: ["Python", "Lisp",  "Prolog"],
-            tools: ["Google Colab"]
-        },
+        databases: ["Postgres", "MongoDB", "MySQL"],
 	    other: ["Git", "Linux", "Arduino", "Raspberry", "Postman"]
     }
 };
