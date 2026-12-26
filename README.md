@@ -1,44 +1,16 @@
-<h1>Hi 👋, I'm Gabriel Vargas González</h1>
-<h3>A passionate Computer Engineer from México</h3>
+# Hi 👋, I'm Gabriel Vargas González
 
-<p align="left">Software developer with skills in design, installation, testing and maintenance of software systems. Proficient in various platforms and programming languages. Capable of effective self-management of independent projects and collaborative skills within a productive team.</p>
+I'm a computer engineer based in Mexico. I build full-stack web and mobile apps.
 
-- 🌱 I’m currently learning **NextJs, Swift ...**
+[Explore my portfolio](https://gabrielvg.netlify.app)
 
-- 📫 How to reach me **gabrielgvg66@gmail.com**
+## Experience and projects
 
-```javascript
-const Gabriel = {
-    pronouns: "He" | "Him",
-    code: ["C++", "Python", "Java", "PHP", "JavaScript"],
-    technologies: {
-        frontEnd: {
-            code: ["ReactJS", "JavaScript", "TypeScript", "HTML5", "Blade PHP Laravel"],
-            style: ["SASS", "CSS", "Bootstrap", "Tailwind"],
-            tools: ["Figma", "Illustrator"]
-        },
-        backEnd: {
-            code: ["Node.js", "Express", "PHP Laravel"],
-            tools: ["Git", "Docker", "Linux"]
-        },
-        mobileApp: {
-            native: ["Android Development", "IOS Development"],
-            frameworks: ["React Native"],
-            tools: ["Xcode", "Android Studio"]
-        },
-        devOps: {
-            tools: ["Docker"]
-        },
-        databases: ["Postgres", "MongoDB", "MySQL"],
-	    other: ["Git", "Linux", "Arduino", "Raspberry", "Postman"]
-    }
-};
-```
+- **Giro26** — I develop software for financial institutions on the Giro26 platform. I also helped build CrediManager, its companion mobile app. [My work at Giro26](https://gabrielvg.netlify.app/#experiencia)
+- **PassQR** — I built PassQR so event staff can check in guests with individual or group QR passes. If someone presents the same pass twice, staff see the original check-in time and the guest count stays accurate. [Try scanning a pass twice](https://gabrielvg.netlify.app/#simulador)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/gabrielvargasgonzález" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="gabrielvargasgonzález" height="30" width="40" /></a>
-<a href="https://instagram.com/gabs21vg" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="gabs21vg" height="30" width="40" /></a>
-</p>
+**Technologies I use** · React · TypeScript · React Native / Expo · Laravel · PostgresSQL
 
-[![](https://visitcount.itsvg.in/api?id=GabrielVargasG&icon=0&color=0)](https://visitcount.itsvg.in)
+## Get in touch
+
+[LinkedIn](https://linkedin.com/in/gabrielvargasgonzález) · [Email me](mailto:gabrielgvg66@gmail.com)
